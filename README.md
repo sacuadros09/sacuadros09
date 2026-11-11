@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi! I'm Santiago Cuadros Mateus<br>🎨 Interactive Media Design Student | 📚 Eighth semester<br><br>🚀 What I Do<br>I have a strong passion for animation and the use of Blender, areas in which I aim to continue developing and deepening my knowledge.<br><br>💡 Ux Research, user experience (UX) design, and user testing<br><br>💻 In terms of programming, I have solid skills in Frontend Development, creating functional and visually appealing interfaces.<br><br>🖥 Development – HTML, CSS, JavaScript, TypeScript, React<br>💻 Design & Prototyping – Figma<br>📊 UX Research – Miro, Notion<br><br><br>
+👋 Hi! I'm Santiago Cuadros Mateus<br>🎨 Interactive Media Design| <br><br>🚀 What I Do<br>I have a strong passion for animation and the use of Blender, areas in which I aim to continue developing and deepening my knowledge.<br><br>💡 Ux Research, user experience (UX) design, and user testing<br><br>💻 In terms of programming, I have solid skills in Frontend Development, creating functional and visually appealing interfaces.<br><br>🖥 Development – HTML, CSS, JavaScript, TypeScript, React<br>💻 Design & Prototyping – Figma<br>📊 UX Research – Miro, Notion<br><br><br>
 
 
 ## 🌐 Socials:
